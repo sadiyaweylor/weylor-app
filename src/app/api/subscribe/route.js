@@ -26,7 +26,6 @@ export async function POST(req) {
     }
 
     /* insert subscriber */
-
     const { error } = await supabase
       .from("subscribers")
       .insert({ email });
