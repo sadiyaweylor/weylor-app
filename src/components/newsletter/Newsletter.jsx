@@ -49,7 +49,7 @@ export default function Newsletter() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="Your email"
+              placeholder="Enter your email"
               className="flex-1 text-neutral-700 rounded-full px-6 py-4 bg-white/70 dark:bg-neutral-900 outline-none focus:ring-2 focus:ring-emerald-400 transition"
             />
 
