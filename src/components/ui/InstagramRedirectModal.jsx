@@ -16,7 +16,6 @@ export default function InstagramRedirectModal({ open, onClose, onConfirm }) {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           />
-
           {/* Modal */}
           <motion.div
             className="fixed inset-0 flex items-center justify-center z-50 px-4 sm:px-6"
